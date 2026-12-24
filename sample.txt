@@ -1,0 +1,6 @@
+^[a-z0-9_-]{3,16}$
+^(a+)+$
+(\w*)*@example\.com
+^(foo|foo)*bar$
+[unclosed
+^\d{4}-\d{2}-\d{2}$
